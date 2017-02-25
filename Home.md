@@ -7,3 +7,7 @@
    * posix_setsid
    * posix_getpid
    * pcntl_fork
+   * pcntl_signal
+   * pcntl_signal_dispatch
+   * pcntl_wait
+   * pcntl_wexitstatus
