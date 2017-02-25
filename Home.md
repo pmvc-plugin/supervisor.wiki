@@ -18,3 +18,12 @@
 
 ## PCNTL Predefined Constants
    * http://php.net/manual/en/pcntl.constants.php
+
+## Linux Kill(2)
+   * http://man7.org/linux/man-pages/man2/kill.2.html
+```
+       If sig is 0, then no signal is sent, but existence and permission
+       checks are still performed; this can be used to check for the
+       existence of a process ID or process group ID that the caller is
+       permitted to signal.
+```
