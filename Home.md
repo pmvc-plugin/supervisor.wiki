@@ -11,3 +11,6 @@
    * pcntl_signal_dispatch
    * pcntl_wait
    * pcntl_wexitstatus
+
+## PCNTL Predefined Constants
+   * http://php.net/manual/en/pcntl.constants.php
