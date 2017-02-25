@@ -1,5 +1,6 @@
 ## Concept
    * https://github.com/brianlmoon/Supervisor
+   * https://github.com/walkor/Workerman
 
 ## pcntl function
    * posix_kill
