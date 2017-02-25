@@ -2,10 +2,14 @@
    * https://github.com/brianlmoon/Supervisor
    * https://github.com/walkor/Workerman
 
-## pcntl function
+## posix function
+   * http://php.net/manual/en/ref.posix.php
    * posix_kill
    * posix_setsid
    * posix_getpid
+
+## pcntl function
+   * http://php.net/manual/en/ref.pcntl.php
    * pcntl_fork
    * pcntl_signal
    * pcntl_signal_dispatch
