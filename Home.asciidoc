@@ -1,14 +1,20 @@
-## Concept
+:toc:
+:toc-placement!:
+toc::[]
+
+== Concept
    * https://github.com/brianlmoon/Supervisor
    * https://github.com/walkor/Workerman
+   * php 8.1 Fiber
+      * https://php.watch/versions/8.1/fibers?fbclid=IwAR2WQj96JCLiSDsx1hCt21a7U_orKKj_zh-AloAoW5BeibMrTzSjjXq8UMA
 
-## posix function
+== posix function
    * http://php.net/manual/en/ref.posix.php
    * posix_kill
    * posix_setsid
    * posix_getpid
 
-## pcntl function
+== pcntl function
    * http://php.net/manual/en/ref.pcntl.php
    * pcntl_fork
    * pcntl_signal
@@ -16,10 +22,10 @@
    * pcntl_wait
    * pcntl_wexitstatus
 
-## PCNTL Predefined Constants
+== PCNTL Predefined Constants
    * http://php.net/manual/en/pcntl.constants.php
 
-## Linux Kill(2)
+== Linux Kill(2)
    * http://man7.org/linux/man-pages/man2/kill.2.html
 ```
        If sig is 0, then no signal is sent, but existence and permission
