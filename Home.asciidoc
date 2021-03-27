@@ -33,3 +33,7 @@ toc::[]
        existence of a process ID or process group ID that the caller is
        permitted to signal.
 ```
+
+== How to trigger SIGUSR1 and SIGUSR2 with php
+https://www.programmersought.com/article/6023314133/
+
