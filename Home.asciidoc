@@ -33,6 +33,7 @@ toc::[]
        existence of a process ID or process group ID that the caller is
        permitted to signal.
 ```
+   ** Example: kill -0 your-id
    * How to use kill send signal
    ** https://www.cyberciti.biz/faq/unix-kill-command-examples/
 
