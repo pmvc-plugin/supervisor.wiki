@@ -33,6 +33,8 @@ toc::[]
        existence of a process ID or process group ID that the caller is
        permitted to signal.
 ```
+   * How to use kill send signal
+   ** https://www.cyberciti.biz/faq/unix-kill-command-examples/
 
 == How to trigger SIGUSR1 and SIGUSR2 with php
 https://www.programmersought.com/article/6023314133/
